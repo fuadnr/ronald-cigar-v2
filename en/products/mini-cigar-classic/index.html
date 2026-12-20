@@ -468,7 +468,13 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .pcard .meta{color:var(--ink3);font-size:15px}
 .pcard .price{margin-top:6px;font:500 24px/1.2 var(--display);color:var(--ink)}
 .pcard .price small{font:400 14px/1 var(--body);color:var(--ink3);margin-left:4px}
-.pcard .act{margin-top:auto;padding-top:14px;display:grid;grid-template-columns:1fr;gap:10px}
+.pcard .cvar{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.pcard .cvar button{min-height:44px;padding:0 14px;font-size:13px}
+.pcard .sws button{width:44px;padding:0;justify-content:center}
+.pcard .sws button i{width:20px;height:20px}
+.pcard .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pcard .cnote{font-size:14px;color:var(--orange2)}
+.pcard .act{margin-top:auto;padding-top:16px;display:grid;grid-template-columns:1fr;gap:10px}
 .pcard .act .btn{padding:0 16px;min-height:50px;font-size:13px;white-space:nowrap}
 @media(max-width:960px){.pcards{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.pcards{grid-template-columns:1fr}}
@@ -533,16 +539,22 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
   <p class="occ"><b><span>Best for</span></b>After a meeting · Morning coffee · Quiet evenings</p></div></section>
 <section class="sec" id="pairing"><div class="wrap"><div class="shd"><h2>Best enjoyed with</h2></div><div class="plist"><div><h3>Black coffee</h3><p>Its earthy base mirrors the cedar, while espresso’s bitterness sets off the creamy middle.</p></div><div><h3>Single malt whisky</h3><p>Highland malts bring out the caramel finish.</p></div><div><h3>Aged oolong tea</h3><p>A refined non-alcoholic pairing that deepens the woody notes.</p></div></div></div></section>
 <section class="sec" id="more" style="border-top:1px solid var(--line)"><div class="wrap"><div class="grp"><h2>You may also like</h2><a class="link" href="../"><span>All products</span> →</a></div><div class="pcards"><article class="pcard card"><a class="pimg" href="../half-corona/" tabindex="-1" aria-hidden="true"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/Half-Corona-Square.png" alt="Half Corona" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"><span class="tag">New</span></a><div class="pb">
-  <h3><a href="../half-corona/">Half Corona</a></h3><p class="meta">Ring 42 &amp; 44 · ±35 min</p><p class="price">Rp 190.000 <small>/ pc</small></p>
-  <div class="act"><a class="btn btn-p" href="../half-corona/"><span>Choose option</span></a></div></div></article><article class="pcard card"><a class="pimg" href="../mini-cigar-reserva/" tabindex="-1" aria-hidden="true"><span class="soon"><span><b>R</b><span>Photo coming soon</span></span></span><span class="tag">New</span></a><div class="pb">
+  <h3><a href="../half-corona/">Half Corona</a></h3><p class="meta">Ring 42 &amp; 44 · ±35 min</p><div class="cvar var" id="hc-ring" role="group" aria-label="Ring gauge"><button type="button" aria-pressed="true">Ring 42</button><button type="button" aria-pressed="false">Ring 44</button></div><div class="var pack" hidden><button type="button" aria-pressed="true">Single</button></div><p class="price">Rp 190.000 <small>/ pc</small></p>
+  <div class="act"><button class="btn btn-p add" type="button"><span>Add to cart</span></button><a class="btn btn-g" href="../half-corona/"><span>View product</span></a></div></div></article><article class="pcard card"><a class="pimg" href="../mini-cigar-reserva/" tabindex="-1" aria-hidden="true"><span class="soon"><span><b>R</b><span>Photo coming soon</span></span></span><span class="tag">New</span></a><div class="pb">
   <h3><a href="../mini-cigar-reserva/">Mini Cigar Reserva</a></h3><p class="meta">Stronger taste</p><p class="price inq"><span>Price on inquiry</span></p>
-  <div class="act"><a class="btn btn-p" href="https://wa.me/6281130888810?text=Hi%20Ronald%20Cigar%2C%20I%27d%20like%20to%20ask%20about%20the%20Mini%20Cigar%20Reserva." target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a></div></div></article><article class="pcard card"><a class="pimg" href="../luxury-cigar-cutter/" tabindex="-1" aria-hidden="true"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/Cigar-Cutter-All.png" alt="Luxury Cigar Cutter" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"><span class="tag">Accessory</span></a><div class="pb">
-  <h3><a href="../luxury-cigar-cutter/">Luxury Cigar Cutter</a></h3><p class="meta">Double blade · Four colours</p><p class="price">Rp 250.000 <small>/ unit</small></p>
-  <div class="act"><a class="btn btn-p" href="../luxury-cigar-cutter/"><span>Choose option</span></a></div></div></article></div></div></section>
+  <div class="act"><a class="btn btn-p" href="https://wa.me/6281130888810?text=Hi%20Ronald%20Cigar%2C%20I%27d%20like%20to%20ask%20about%20the%20Mini%20Cigar%20Reserva." target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a><a class="btn btn-g" href="../mini-cigar-reserva/"><span>View product</span></a></div></div></article><article class="pcard card"><a class="pimg" href="../luxury-cigar-cutter/" tabindex="-1" aria-hidden="true"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/Cigar-Cutter-All.png" alt="Luxury Cigar Cutter" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"><span class="tag">Accessory</span></a><div class="pb">
+  <h3><a href="../luxury-cigar-cutter/">Luxury Cigar Cutter</a></h3><p class="meta">Double blade · Four colours</p><div class="cvar sws var opt" role="group" aria-label="Colour"><button type="button" aria-pressed="false" style="--c:#1B1B1B" aria-label="Black" title="Black"><i></i><span class="vh">Black</span></button><button type="button" aria-pressed="false" style="--c:#C9A84C" aria-label="Gold" title="Gold"><i></i><span class="vh">Gold</span></button><button type="button" aria-pressed="false" style="--c:#A7ABB0" aria-label="Silver" title="Silver"><i></i><span class="vh">Silver</span></button><button type="button" aria-pressed="false" style="--c:#E3A82B" aria-label="Yellow" title="Yellow"><i></i><span class="vh">Yellow</span></button></div><p class="cnote" hidden><span>Choose a colour first.</span></p><p class="price">Rp 250.000 <small>/ unit</small></p>
+  <div class="act"><button class="btn btn-p add" type="button"><span>Add to cart</span></button><a class="btn btn-g" href="../luxury-cigar-cutter/"><span>View product</span></a></div></div></article></div></div></section>
 <script>
 (()=>{const mi=document.getElementById('pdp-img'),tb=[...document.querySelectorAll('.pthumbs button')];
 function show(i){tb.forEach((b,k)=>b.setAttribute('aria-current',k===i));const s=tb[i].querySelector('img').src;if(mi.src!==s){mi.style.opacity=.3;setTimeout(()=>{mi.src=s;mi.style.opacity=1},150)}}
 tb.forEach((b,i)=>b.addEventListener('click',()=>show(i)));})();
+</script><script>
+(()=>{document.querySelectorAll('.pcard .cvar').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const n=g.parentElement.querySelector('.cnote');if(n)n.hidden=true}));
+document.addEventListener('click',e=>{const a=e.target.closest('.pcard .add');if(!a)return;const g=a.closest('.pcard').querySelector('.cvar.opt');
+if(g&&!g.querySelector('[aria-pressed=true]')){e.stopImmediatePropagation();const n=g.parentElement.querySelector('.cnote');n.hidden=false;
+g.animate([{transform:'translateX(0)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(0)'}],{duration:300})}},true)})();
 </script>
 </main>
 <!-- ============ FOOTER ============ -->
