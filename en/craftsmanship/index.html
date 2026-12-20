@@ -366,14 +366,14 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .lnk p{color:var(--ink2);margin-top:6px}
 @media(max-width:700px){.lnks{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.lnk .ph img{transition:none}}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);counter-reset:s;position:relative}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);counter-reset:s;position:relative}
 .steps li{counter-increment:s;position:relative}
 .steps li::before{content:counter(s,decimal-leading-zero);display:grid;place-items:center;width:60px;height:60px;border-radius:50%;border:1px solid var(--gold);font:500 21px/1 var(--display);color:var(--gold);background:#17100B;position:relative;z-index:1;margin-bottom:24px}
 .steps li::after{content:"";position:absolute;top:30px;left:60px;right:calc(-1 * clamp(20px,2.6vw,40px));height:1px;background:rgba(201,168,76,.45)}
 .steps li:last-child::after{display:none}
 .steps h3{font-size:clamp(24px,2vw,28px);margin-bottom:8px}
 .steps p{color:var(--ink2)}
-@media(max-width:960px){.steps{grid-template-columns:1fr 1fr;row-gap:40px}.steps li::after{display:none}}
+@media(max-width:860px){.steps{grid-template-columns:1fr;row-gap:40px}.steps li::after{display:none}}
 @media(max-width:560px){.steps{grid-template-columns:1fr}}
 .apply{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid rgba(201,168,76,.25)}
 .apply>.ph{min-height:100%;position:relative}
@@ -432,18 +432,21 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
     <div class="ok"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg><span>Passes</span></h3><ul><li>An even Colorado wrapper, free of marks or tears</li><li>A smooth draw, neither loose nor tight</li><li>Weight within ±0.3 g of the standard</li><li>A straight body with no soft spots</li><li>An even burn line in the test burn</li></ul></div>
     <div class="no"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>Rejected</span></h3><ul><li>Any crack, split or uneven wrapper</li><li>A draw that is too tight or too loose</li><li>Weight outside the tolerance</li><li>Soft spots from uneven filling</li><li>A burn that drifts off line</li></ul></div>
   </div>
-  <p class="note">A rejected cigar is never sold off cheaply or repackaged. It is destroyed at our facility, without exception.</p>
+  <p class="note">A rejected cigar is never sold as a second or repackaged. It is disposed of at our facility, without exception.</p>
 </div></section>
 
 <section class="imgband"><div class="ph"><img src="https://lh3.googleusercontent.com/d/1dirtwejZrXXhKznIZip8o0iT8l5xa2h_=w2000" alt="A Ronald Cigar being lit" loading="lazy" style="object-position:center 40%" onerror="this.style.visibility='hidden'"></div><div class="wrap">
   <blockquote>“A cigar is not something you manufacture. It is a result you earn, through patience, consistency and an honest understanding of the leaf.”</blockquote>
 </div></section>
 
-<section class="sec" id="maker"><div class="wrap duo rev">
-  <div class="frame"><div class="ph"><img src="https://lh3.googleusercontent.com/d/1vGWAH-ccnCLNqW4OXQj0TmnvXSJiCg-v=w1600" alt="Ronald Cigar in the humidor" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div></div>
+<section class="sec" id="maker"><div class="wrap duo">
   <div class="txt"><h2>The hands behind every cigar</h2>
     <p>Ronald Cigar is made at the facility of <strong>PT Cipta Gading Tembakao</strong> in Tangerang, Banten, a company with deep roots in Indonesia’s tobacco industry.</p>
     <p>Production is led by a master torcedor with more than twenty years of experience. The same hands that blend the filler also check the finished cigar, because only someone who understands every step can keep a handmade cigar consistent.</p>
+  </div>
+  <div class="stats" style="grid-template-columns:1fr 1fr">
+    <div><b>20+</b><span>years of experience behind our master torcedor</span></div>
+    <div><b>100%</b><span>produced in Indonesia</span></div>
   </div>
 </div></section>
 
@@ -451,8 +454,8 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
   <div class="shd"><h2>Craft you can taste</h2>
     <p class="lead">Care in the rolling becomes an even burn. Care in the leaf becomes depth of flavour.</p></div>
   <div class="prods">
-    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-4.jpg" alt="Ronald Cigar Mini Cigar Classic" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Mini Cigar Classic</h3><p>Short, smooth and easy to share. Made for a well-earned pause.</p><p class="spx">Ring 22 · 91 mm · ±12 min</p></div></a>
-    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-6.jpg" alt="Ronald Cigar Half Corona" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Half Corona</h3><p>A longer format for those who want to stay with the ritual a little longer.</p></div></a>
+    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-4.jpg" alt="Ronald Cigar Mini Cigar Classic" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Mini Cigar Classic</h3><p>Our premium mini cigar, made from Havana Seed tobacco.</p><p class="spx">Ring 22 · 91 mm · ±12 min</p></div></a>
+    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-6.jpg" alt="Ronald Cigar Half Corona" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Half Corona</h3><p>A longer format for those who want to extend the ritual.</p></div></a>
   </div>
 </div></section>
 

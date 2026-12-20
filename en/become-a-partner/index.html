@@ -366,14 +366,14 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .lnk p{color:var(--ink2);margin-top:6px}
 @media(max-width:700px){.lnks{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.lnk .ph img{transition:none}}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);counter-reset:s;position:relative}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);counter-reset:s;position:relative}
 .steps li{counter-increment:s;position:relative}
 .steps li::before{content:counter(s,decimal-leading-zero);display:grid;place-items:center;width:60px;height:60px;border-radius:50%;border:1px solid var(--gold);font:500 21px/1 var(--display);color:var(--gold);background:#17100B;position:relative;z-index:1;margin-bottom:24px}
 .steps li::after{content:"";position:absolute;top:30px;left:60px;right:calc(-1 * clamp(20px,2.6vw,40px));height:1px;background:rgba(201,168,76,.45)}
 .steps li:last-child::after{display:none}
 .steps h3{font-size:clamp(24px,2vw,28px);margin-bottom:8px}
 .steps p{color:var(--ink2)}
-@media(max-width:960px){.steps{grid-template-columns:1fr 1fr;row-gap:40px}.steps li::after{display:none}}
+@media(max-width:860px){.steps{grid-template-columns:1fr;row-gap:40px}.steps li::after{display:none}}
 @media(max-width:560px){.steps{grid-template-columns:1fr}}
 .apply{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid rgba(201,168,76,.25)}
 .apply>.ph{min-height:100%;position:relative}
@@ -418,7 +418,6 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 <section class="sec warm" id="how"><div class="wrap">
   <div class="shd"><h2>How it works</h2></div>
   <ol class="steps"><li><h3>Say hello</h3><p>Tell us a little about your venue on WhatsApp or through the form below.</p></li>
-<li><h3>Get acquainted</h3><p>We visit to get a feel for your space and your guests, then choose the right products and display together.</p></li>
 <li><h3>First stock</h3><p>We deliver your first 20 to 50 boxes, with nothing to pay upfront.</p></li>
 <li><h3>Sell &amp; settle</h3><p>Every two weeks we settle what has sold and top up what you need. No contract lock-in.</p></li></ol>
 </div></section>
@@ -427,7 +426,7 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
   <div class="apply">
     <div class="side"><div class="ph"><img src="https://lh3.googleusercontent.com/d/1dirtwejZrXXhKznIZip8o0iT8l5xa2h_=w2000" alt="Lighting a Ronald Cigar" loading="lazy" style="object-position:center 40%" onerror="this.style.visibility='hidden'"></div><div class="cb">
       <h2>Let’s get acquainted</h2>
-      <p class="lead">Fill in this short form and our team will reach out on WhatsApp to arrange a visit.</p>
+      <p class="lead">Fill in this short form. It opens WhatsApp with your details ready to send to our team.</p>
       <p style="margin-top:22px"><a class="link" href="https://wa.me/6281130888810?text=Hi%20Ronald%20Cigar%2C%20I%20would%20like%20to%20partner%20with%20my%20venue." target="_blank" rel="noopener">+62 811-3088-8810 →</a></p></div></div>
     <div class="formbox"><form class="pform" id="pform" novalidate>
       <div><label for="pf-name">Your name</label><input id="pf-name" name="name" autocomplete="name" required></div>

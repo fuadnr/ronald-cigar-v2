@@ -366,14 +366,14 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .lnk p{color:var(--ink2);margin-top:6px}
 @media(max-width:700px){.lnks{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.lnk .ph img{transition:none}}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);counter-reset:s;position:relative}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);counter-reset:s;position:relative}
 .steps li{counter-increment:s;position:relative}
 .steps li::before{content:counter(s,decimal-leading-zero);display:grid;place-items:center;width:60px;height:60px;border-radius:50%;border:1px solid var(--gold);font:500 21px/1 var(--display);color:var(--gold);background:#17100B;position:relative;z-index:1;margin-bottom:24px}
 .steps li::after{content:"";position:absolute;top:30px;left:60px;right:calc(-1 * clamp(20px,2.6vw,40px));height:1px;background:rgba(201,168,76,.45)}
 .steps li:last-child::after{display:none}
 .steps h3{font-size:clamp(24px,2vw,28px);margin-bottom:8px}
 .steps p{color:var(--ink2)}
-@media(max-width:960px){.steps{grid-template-columns:1fr 1fr;row-gap:40px}.steps li::after{display:none}}
+@media(max-width:860px){.steps{grid-template-columns:1fr;row-gap:40px}.steps li::after{display:none}}
 @media(max-width:560px){.steps{grid-template-columns:1fr}}
 .apply{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid rgba(201,168,76,.25)}
 .apply>.ph{min-height:100%;position:relative}
@@ -432,18 +432,21 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
     <div class="ok"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg><span>通过</span></h3><ul><li>Colorado 茄衣色泽均匀，无瑕疵、无破损</li><li>吸阻顺滑，不松不紧</li><li>重量误差在 ±0.3 克以内</li><li>茄身笔直，无软点</li><li>试燃时燃烧线均匀</li></ul></div>
     <div class="no"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>淘汰</span></h3><ul><li>任何裂痕、开裂或茄衣不匀</li><li>吸阻过紧或过松</li><li>重量超出误差范围</li><li>填充不匀导致的软点</li><li>燃烧线偏斜</li></ul></div>
   </div>
-  <p class="note">被淘汰的雪茄绝不会低价出售或重新包装，一律在厂内销毁，没有例外。</p>
+  <p class="note">被淘汰的雪茄绝不会作为次品出售或重新包装，一律在厂内处理，没有例外。</p>
 </div></section>
 
 <section class="imgband"><div class="ph"><img src="https://lh3.googleusercontent.com/d/1dirtwejZrXXhKznIZip8o0iT8l5xa2h_=w2000" alt="A Ronald Cigar being lit" loading="lazy" style="object-position:center 40%" onerror="this.style.visibility='hidden'"></div><div class="wrap">
   <blockquote>“雪茄不是制造出来的产品，而是凭耐心、坚持与对烟叶的真诚理解换来的成果。”</blockquote>
 </div></section>
 
-<section class="sec" id="maker"><div class="wrap duo rev">
-  <div class="frame"><div class="ph"><img src="https://lh3.googleusercontent.com/d/1vGWAH-ccnCLNqW4OXQj0TmnvXSJiCg-v=w1600" alt="Ronald Cigar in the humidor" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div></div>
+<section class="sec" id="maker"><div class="wrap duo">
   <div class="txt"><h2>每支雪茄背后的双手</h2>
     <p>Ronald Cigar 产自万丹省唐格朗的 <strong>PT Cipta Gading Tembakao</strong>，这家公司在印尼烟草业根基深厚。</p>
     <p>生产由一位拥有二十余年经验的卷烟大师主导。调配茄芯的双手，也亲自检验每一支成品——因为只有懂得每道工序的人，才能守住手工雪茄的稳定品质。</p>
+  </div>
+  <div class="stats" style="grid-template-columns:1fr 1fr">
+    <div><b>20+</b><span>年卷烟大师经验</span></div>
+    <div><b>100%</b><span>印尼本土生产</span></div>
   </div>
 </div></section>
 
@@ -451,8 +454,8 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
   <div class="shd"><h2>可以品尝到的工艺</h2>
     <p class="lead">卷制时的用心，化为均匀的燃烧；选叶时的讲究，化为层次丰富的风味。</p></div>
   <div class="prods">
-    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-4.jpg" alt="Ronald Cigar Mini Cigar Classic" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Mini Cigar Classic</h3><p>短小、顺滑、便于分享，为忙里偷闲而生。</p><p class="spx">Ring 22 · 91 mm · ±12 分钟</p></div></a>
-    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-6.jpg" alt="Ronald Cigar Half Corona" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Half Corona</h3><p>更长的规格，献给想多停留片刻的您。</p></div></a>
+    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-4.jpg" alt="Ronald Cigar Mini Cigar Classic" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Mini Cigar Classic</h3><p>我们的高级迷你雪茄，选用 Havana Seed 烟叶。</p><p class="spx">Ring 22 · 91 mm · ±12 分钟</p></div></a>
+    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-6.jpg" alt="Ronald Cigar Half Corona" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Half Corona</h3><p>更长的规格，献给想延长品味时光的您。</p></div></a>
   </div>
 </div></section>
 

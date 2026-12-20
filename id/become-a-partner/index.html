@@ -366,14 +366,14 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .lnk p{color:var(--ink2);margin-top:6px}
 @media(max-width:700px){.lnks{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.lnk .ph img{transition:none}}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);counter-reset:s;position:relative}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);counter-reset:s;position:relative}
 .steps li{counter-increment:s;position:relative}
 .steps li::before{content:counter(s,decimal-leading-zero);display:grid;place-items:center;width:60px;height:60px;border-radius:50%;border:1px solid var(--gold);font:500 21px/1 var(--display);color:var(--gold);background:#17100B;position:relative;z-index:1;margin-bottom:24px}
 .steps li::after{content:"";position:absolute;top:30px;left:60px;right:calc(-1 * clamp(20px,2.6vw,40px));height:1px;background:rgba(201,168,76,.45)}
 .steps li:last-child::after{display:none}
 .steps h3{font-size:clamp(24px,2vw,28px);margin-bottom:8px}
 .steps p{color:var(--ink2)}
-@media(max-width:960px){.steps{grid-template-columns:1fr 1fr;row-gap:40px}.steps li::after{display:none}}
+@media(max-width:860px){.steps{grid-template-columns:1fr;row-gap:40px}.steps li::after{display:none}}
 @media(max-width:560px){.steps{grid-template-columns:1fr}}
 .apply{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid rgba(201,168,76,.25)}
 .apply>.ph{min-height:100%;position:relative}
@@ -418,7 +418,6 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 <section class="sec warm" id="how"><div class="wrap">
   <div class="shd"><h2>Bagaimana kerja samanya berjalan</h2></div>
   <ol class="steps"><li><h3>Hubungi kami</h3><p>Ceritakan sedikit tentang venue Anda lewat WhatsApp atau formulir di bawah.</p></li>
-<li><h3>Saling mengenal</h3><p>Kami berkunjung untuk mengenal suasana dan tamu Anda, lalu bersama menentukan produk dan display yang paling pas.</p></li>
 <li><h3>Stok pertama</h3><p>Stok awal 20 hingga 50 kotak kami kirimkan, tanpa biaya di muka.</p></li>
 <li><h3>Jual &amp; selesaikan</h3><p>Setiap dua minggu, kami menagih yang terjual dan mengisi ulang yang dibutuhkan. Tanpa kontrak yang mengikat.</p></li></ol>
 </div></section>
@@ -427,7 +426,7 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
   <div class="apply">
     <div class="side"><div class="ph"><img src="https://lh3.googleusercontent.com/d/1dirtwejZrXXhKznIZip8o0iT8l5xa2h_=w2000" alt="Lighting a Ronald Cigar" loading="lazy" style="object-position:center 40%" onerror="this.style.visibility='hidden'"></div><div class="cb">
       <h2>Mari berkenalan</h2>
-      <p class="lead">Isi formulir singkat ini, dan tim kami akan menghubungi Anda lewat WhatsApp untuk mengatur kunjungan.</p>
+      <p class="lead">Isi formulir singkat ini. WhatsApp akan terbuka dengan pesan yang sudah terisi, tinggal kirim ke tim kami.</p>
       <p style="margin-top:22px"><a class="link" href="https://wa.me/6281130888810?text=Halo%20Ronald%20Cigar%2C%20saya%20tertarik%20menjadi%20partner%20untuk%20venue%20saya." target="_blank" rel="noopener">+62 811-3088-8810 →</a></p></div></div>
     <div class="formbox"><form class="pform" id="pform" novalidate>
       <div><label for="pf-name">Nama Anda</label><input id="pf-name" name="name" autocomplete="name" required></div>

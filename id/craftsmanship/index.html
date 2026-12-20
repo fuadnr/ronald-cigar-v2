@@ -366,14 +366,14 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .lnk p{color:var(--ink2);margin-top:6px}
 @media(max-width:700px){.lnks{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.lnk .ph img{transition:none}}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);counter-reset:s;position:relative}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);counter-reset:s;position:relative}
 .steps li{counter-increment:s;position:relative}
 .steps li::before{content:counter(s,decimal-leading-zero);display:grid;place-items:center;width:60px;height:60px;border-radius:50%;border:1px solid var(--gold);font:500 21px/1 var(--display);color:var(--gold);background:#17100B;position:relative;z-index:1;margin-bottom:24px}
 .steps li::after{content:"";position:absolute;top:30px;left:60px;right:calc(-1 * clamp(20px,2.6vw,40px));height:1px;background:rgba(201,168,76,.45)}
 .steps li:last-child::after{display:none}
 .steps h3{font-size:clamp(24px,2vw,28px);margin-bottom:8px}
 .steps p{color:var(--ink2)}
-@media(max-width:960px){.steps{grid-template-columns:1fr 1fr;row-gap:40px}.steps li::after{display:none}}
+@media(max-width:860px){.steps{grid-template-columns:1fr;row-gap:40px}.steps li::after{display:none}}
 @media(max-width:560px){.steps{grid-template-columns:1fr}}
 .apply{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid rgba(201,168,76,.25)}
 .apply>.ph{min-height:100%;position:relative}
@@ -432,18 +432,21 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
     <div class="ok"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg><span>Lolos</span></h3><ul><li>Wrapper Colorado yang rata, tanpa noda atau sobekan</li><li>Tarikan halus, tidak longgar dan tidak berat</li><li>Berat dalam toleransi ±0,3 g dari standar</li><li>Badan lurus tanpa bagian yang lembek</li><li>Bakaran yang rata saat uji bakar</li></ul></div>
     <div class="no"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>Ditolak</span></h3><ul><li>Retak, terbelah, atau wrapper yang tidak rata</li><li>Tarikan yang terlalu berat atau terlalu longgar</li><li>Berat di luar batas toleransi</li><li>Bagian lembek karena isian tidak merata</li><li>Bakaran yang melenceng</li></ul></div>
   </div>
-  <p class="note">Cerutu yang tidak lolos tidak pernah dijual murah atau dikemas ulang. Semuanya dimusnahkan di fasilitas kami, tanpa pengecualian.</p>
+  <p class="note">Cerutu yang tidak lolos tidak pernah dijual sebagai produk kelas dua atau dikemas ulang. Semuanya dibuang di fasilitas kami, tanpa pengecualian.</p>
 </div></section>
 
 <section class="imgband"><div class="ph"><img src="https://lh3.googleusercontent.com/d/1dirtwejZrXXhKznIZip8o0iT8l5xa2h_=w2000" alt="A Ronald Cigar being lit" loading="lazy" style="object-position:center 40%" onerror="this.style.visibility='hidden'"></div><div class="wrap">
   <blockquote>“Cerutu bukan sekadar barang yang diproduksi. Ia adalah hasil dari kesabaran, konsistensi, dan pemahaman yang jujur tentang daun tembakau.”</blockquote>
 </div></section>
 
-<section class="sec" id="maker"><div class="wrap duo rev">
-  <div class="frame"><div class="ph"><img src="https://lh3.googleusercontent.com/d/1vGWAH-ccnCLNqW4OXQj0TmnvXSJiCg-v=w1600" alt="Ronald Cigar in the humidor" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div></div>
+<section class="sec" id="maker"><div class="wrap duo">
   <div class="txt"><h2>Tangan di balik setiap batang</h2>
     <p>Ronald Cigar dibuat di fasilitas <strong>PT Cipta Gading Tembakao</strong> di Tangerang, Banten, perusahaan yang sudah lama berakar di industri tembakau Indonesia.</p>
     <p>Produksinya dipimpin oleh seorang master torcedor dengan pengalaman lebih dari dua puluh tahun. Tangan yang meracik filler adalah tangan yang sama yang memeriksa cerutu jadinya, karena konsistensi cerutu handmade hanya bisa dijaga oleh orang yang memahami setiap tahapnya.</p>
+  </div>
+  <div class="stats" style="grid-template-columns:1fr 1fr">
+    <div><b>20+</b><span>tahun pengalaman master torcedor kami</span></div>
+    <div><b>100%</b><span>diproduksi di Indonesia</span></div>
   </div>
 </div></section>
 
@@ -451,8 +454,8 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
   <div class="shd"><h2>Hasil yang bisa Anda rasakan</h2>
     <p class="lead">Ketelitian saat menggulung menjadi bakaran yang rata. Ketelitian memilih daun menjadi rasa yang dalam.</p></div>
   <div class="prods">
-    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-4.jpg" alt="Ronald Cigar Mini Cigar Classic" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Mini Cigar Classic</h3><p>Ringkas, halus, dan mudah dibagi. Pas untuk jeda di sela kesibukan.</p><p class="spx">Ring 22 · 91 mm · ±12 menit</p></div></a>
-    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-6.jpg" alt="Ronald Cigar Half Corona" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Half Corona</h3><p>Format yang lebih panjang untuk Anda yang ingin berlama-lama menikmati ritualnya.</p></div></a>
+    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-4.jpg" alt="Ronald Cigar Mini Cigar Classic" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Mini Cigar Classic</h3><p>Cerutu mini premium kami, dari tembakau Havana Seed.</p><p class="spx">Ring 22 · 91 mm · ±12 menit</p></div></a>
+    <a class="prod" href="../home/#collection"><div class="ph"><img src="https://ronaldcigar.com/wp-content/uploads/2026/04/download-6.jpg" alt="Ronald Cigar Half Corona" loading="lazy" style="object-position:center" onerror="this.style.visibility='hidden'"></div><div class="cb"><h3>Half Corona</h3><p>Format yang lebih panjang untuk Anda yang ingin memperpanjang ritualnya.</p></div></a>
   </div>
 </div></section>
 
