@@ -169,7 +169,8 @@ p{margin:0}.lead{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:60
 .crumb a{color:var(--ink2);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(240,122,62,.5)}
 .crumb a:hover{color:var(--ink)}
 .lhero h1{font-family:var(--hero);font-weight:400;font-size:clamp(52px,7.4vw,108px);line-height:1;letter-spacing:.005em;max-width:13ch;text-wrap:balance}
-html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:clamp(40px,5.6vw,76px);line-height:1.2}
+html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:clamp(40px,5.6vw,76px);line-height:1.2;max-width:12em}
+@media(max-width:600px){.lhero h1{font-size:clamp(40px,11vw,52px)}}
 .lhero .lead{margin:26px 0 36px;max-width:56ch}
 .lhero .act{display:flex;flex-wrap:wrap;gap:12px}
 .btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}
@@ -240,6 +241,7 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .duo.rev>:first-child{order:2}
 .duo .txt p{color:var(--ink2);margin-top:18px;max-width:60ch}
 .duo .txt h2+p{margin-top:24px}
+@media(min-width:901px){#leaf .duo{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
 .duo .txt strong{color:var(--ink);font-weight:600}
 @media(max-width:900px){.duo{grid-template-columns:1fr}.duo.rev>:first-child{order:0}}
 .frame{position:relative;isolation:isolate;margin:0 18px 18px 0}
