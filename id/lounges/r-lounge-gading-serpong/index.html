@@ -452,7 +452,9 @@ document.querySelectorAll('.dd').forEach(dd=>{
 
 /* ---------- this page ---------- */
 document.querySelectorAll('.nav a[href$="lounges/"],.drawer a[href$="lounges/"]').forEach(a=>a.setAttribute('aria-current','page'));
-document.querySelectorAll('.lang a[hreflang]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('rc-lang',a.getAttribute('lang'))}catch(e){}}));
+const POS_SEL='main section,main article,main .grp-hd,footer';
+document.querySelectorAll('.lang a[hreflang]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('rc-lang',a.getAttribute('lang'));const els=[...document.querySelectorAll(POS_SEL)],y=scrollY+100;let k=-1;els.forEach((e,j)=>{if(e.getBoundingClientRect().top+scrollY<=y)k=j});const o=k<0?scrollY:scrollY-(els[k].getBoundingClientRect().top+scrollY);sessionStorage.setItem('rc-pos',JSON.stringify({p:a.href.split('#')[0],i:k,o:o}))}catch(e){}}));
+(()=>{let s=null;try{s=JSON.parse(sessionStorage.getItem('rc-pos')||'null');sessionStorage.removeItem('rc-pos')}catch(e){}if(!s||s.p!==location.href.split('#')[0])return;const go=()=>{const e=s.i<0?null:document.querySelectorAll(POS_SEL)[s.i];window.scrollTo({top:e?e.getBoundingClientRect().top+scrollY+s.o:s.o,behavior:'instant'})};go();addEventListener('load',go,{once:true});})();
 }
 </script>
 </body>
