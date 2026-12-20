@@ -197,7 +197,7 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .gal .ph:first-child{grid-row:1/3}
 @media(max-width:700px){.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto;height:auto}.gal .ph{aspect-ratio:1/1}.gal .ph:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:4/3}}
 .band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.band .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:end}
+.band .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:center}
 .band .lead{margin-top:20px}
 @media(max-width:900px){.band .wrap{grid-template-columns:1fr;align-items:start}}
 .visit{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:stretch}
@@ -327,14 +327,18 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .bcard p{color:var(--ink2)}
 @media(max-width:960px){.bgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.bgrid{grid-template-columns:1fr}}
-.plogos{background:linear-gradient(160deg,#DED2BE,#CDBFA6);padding:clamp(48px,6vw,80px) 0}
+.plogos{background:#E6DCCB;padding:clamp(48px,6vw,80px) 0}
 .plogos p{color:#4a3d30;text-align:center;font-size:15px;margin-bottom:26px}
-.plogos ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 40px;align-items:center;max-width:1040px}
-.plogos li{display:grid;place-items:center;height:120px}
-.plogos img{width:100%;height:100%;object-fit:contain}
+.mq2{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq2 ul{list-style:none;margin:0;padding:0;display:flex;background:#E6DCCB;width:max-content;animation:mq2 70s linear infinite}
+.mq2:hover ul{animation-play-state:paused}
+@keyframes mq2{to{transform:translateX(-50%)}}
+.plogos li{flex:0 0 auto;display:flex;align-items:center;justify-content:center;height:140px;width:260px;padding:0 20px}
+.plogos img{display:block;width:auto;height:auto;max-width:220px;max-height:100px;mix-blend-mode:multiply}
+@media(max-width:700px){.plogos li{height:110px;width:190px;padding:0 14px}.plogos img{max-width:160px;max-height:80px}.mq2 ul{animation-duration:55s}}
+@media(prefers-reduced-motion:reduce){.mq2 ul{animation:none;flex-wrap:wrap;justify-content:center;width:auto}.mq2 li[aria-hidden]{display:none}.mq2{-webkit-mask-image:none;mask-image:none}}
 .plogos .lmore{text-align:center;margin-top:26px}
 .plogos .lmore a{color:#2a2018;border-bottom:1px solid var(--orange);font:600 14px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:12px 0;display:inline-block}
-@media(max-width:700px){.plogos ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px}.plogos li{height:96px}}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:clamp(28px,3vw,40px)}
 .filters button{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border:1px solid var(--line);background:none;color:var(--ink2);font:500 14px/1 var(--body);letter-spacing:.04em;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
 .filters button i{width:10px;height:10px;border-radius:50%;background:var(--c,var(--ink3))}
@@ -344,8 +348,8 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .venue{border:1px solid var(--line);border-top:3px solid var(--c);background:var(--bg2);display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
 .venue:hover{transform:translateY(-3px)}
 .venue[hidden]{display:none}
-.venue .logo{height:200px;display:grid;place-items:center;background:linear-gradient(160deg,#DED2BE,#CDBFA6);padding:18px 32px}
-.venue .logo img{width:100%;height:100%;object-fit:contain}
+.venue .logo{height:210px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(160deg,#ECE4D6,#E0D5C2);padding:24px}
+.venue .logo img{display:block;width:auto;height:auto;max-width:280px;max-height:140px;mix-blend-mode:multiply}
 .venue .cb{padding:24px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
 .venue .meta{display:flex;align-items:center;gap:9px;font:600 12px/1.4 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
 .venue .meta i{width:8px;height:8px;border-radius:50%;background:var(--c)}

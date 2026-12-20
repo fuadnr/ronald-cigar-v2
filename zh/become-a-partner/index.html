@@ -197,7 +197,7 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .gal .ph:first-child{grid-row:1/3}
 @media(max-width:700px){.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto;height:auto}.gal .ph{aspect-ratio:1/1}.gal .ph:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:4/3}}
 .band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.band .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:end}
+.band .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:center}
 .band .lead{margin-top:20px}
 @media(max-width:900px){.band .wrap{grid-template-columns:1fr;align-items:start}}
 .visit{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:stretch}
@@ -400,7 +400,7 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 .dd-menu a[aria-current=page] b{color:var(--orange2)}
 </style>
 <section class="lhero"><div class="ph"><img fetchpriority="high" src="https://lh3.googleusercontent.com/d/1-TgQrypH77yc-ZSh3sL9VII-CinlHo-E=w2000" alt="A lounge serving Ronald Cigar" style="object-position:center 45%" onerror="this.style.visibility='hidden'"></div><div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="../home/"><span>首页</span></a><span aria-hidden="true">/</span><span aria-current="page">成为合作伙伴</span></nav>
-  <h1>为您的宾客带来 Ronald Cigar</h1><p class="lead">面向高尔夫俱乐部、酒吧、咖啡馆与会所的寄售合作。无需前期资金，利润可观，更有一支让宾客念念不忘的雪茄。</p><div class="act"><a class="btn btn-p" href="#apply"><span>开始洽谈</span></a><a class="btn btn-g" href="../partner-venues/"><span>查看合作场所</span></a></div></div></section>
+  <h1>让 Ronald Cigar 进驻您的场所</h1><p class="lead">高尔夫俱乐部、私人会所、高端酒吧：若您的宾客追求最好的，我们应该谈谈。零资金风险、优厚利润，产品本身就是最好的说明。</p><div class="act"><a class="btn btn-p" href="#apply"><span>开始洽谈</span></a><a class="btn btn-g" href="../partner-venues/"><span>查看合作场所</span></a></div></div></section>
 
 <section class="plogos" aria-label="部分合作场所"><div class="wrap">
   <p>已进驻的部分场所</p>
@@ -416,7 +416,7 @@ run('.venue .logo img',24000,280,140);run('.plogos img',13000,220,100)})();
 </script>
 <section class="sec" id="benefits"><div class="wrap">
   <div class="shd"><h2>为何与我们合作</h2>
-    <p class="lead">一切都为您安排妥当，让您和团队轻松提供 Ronald Cigar。</p></div>
+    <p class="lead">独家寄售合作模式：零资金风险、优厚利润，从第一天起提升您场所的格调。</p></div>
   <div class="bgrid"><div class="bcard"><span class="bic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>无需前期资金</h3><p>我们铺货，您销售，之后再结算。您的场所无需承担资金风险。</p></div>
 <div class="bcard"><span class="bic"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 4 6-7"/><path d="M15 8h5v5"/></svg></span><h3>易于销售</h3><p>高价值产品，与咖啡、威士忌或一局高尔夫后的时光自然相配。</p></div>
 <div class="bcard"><span class="bic"><svg viewBox="0 0 24 24"><path d="M4 18h16M5 18l-1-10 5 4 3-6 3 6 5-4-1 10"/></svg></span><h3>增添格调</h3><p>包装典雅的手工 Havana Seed 雪茄，为您的场所在宾客眼中增添一份格调。</p></div>
@@ -441,7 +441,7 @@ run('.venue .logo img',24000,280,140);run('.plogos img',13000,220,100)})();
     <div class="formbox"><form class="pform" id="pform" novalidate>
       <div><label for="pf-name">您的姓名</label><input id="pf-name" name="name" autocomplete="name" required></div>
       <div><label for="pf-venue">场所名称</label><input id="pf-venue" name="venue" autocomplete="organization" required></div>
-      <div><label for="pf-type">场所类型</label><select id="pf-type" name="type"><option value="">请选择</option><option>高尔夫俱乐部</option><option>酒吧或餐厅</option><option>咖啡馆</option><option>雪茄会所或门店</option><option>酒店或私人俱乐部</option><option>其他</option></select></div>
+      <div><label for="pf-type">场所类型</label><select id="pf-type" name="type"><option value="">请选择</option><option>高尔夫俱乐部</option><option>酒吧或餐厅</option><option>咖啡馆</option><option>雪茄会所或门店</option><option>其他</option></select></div>
       <div><label for="pf-city">城市</label><input id="pf-city" name="city" autocomplete="address-level2"></div>
       <div class="full"><label for="pf-phone">WhatsApp 号码</label><input id="pf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxxxx"></div>
       <div class="full"><label for="pf-msg">还有什么想告诉我们的吗？</label><textarea id="pf-msg" name="msg"></textarea></div>
