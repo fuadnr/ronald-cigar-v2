@@ -127,15 +127,15 @@ p{margin:0}.lead{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:60
 <div class="dd">
 <button aria-controls="dd-buy" aria-expanded="false" class="dd-btn" type="button"><span>Find Us</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 9l6 6 6-6"></path></svg></button>
 <div class="dd-menu" id="dd-buy">
-<a href="../partner/#venues"><b>Partner venues</b><span>Golf clubs, bars and cafés that stock Ronald Cigar</span></a>
-<a href="../partner/#join"><b>Become a partner</b><span>Stock Ronald Cigar at your venue</span></a>
+<a href="../partner-venues/"><b>Partner venues</b><span>Golf clubs, bars and cafés that stock Ronald Cigar</span></a>
+<a href="../become-a-partner/"><b>Become a partner</b><span>Stock Ronald Cigar at your venue</span></a>
 </div>
 </div>
 <div class="dd">
 <button aria-controls="dd-story" aria-expanded="false" class="dd-btn" type="button"><span>About Us</span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 9l6 6 6-6"></path></svg></button>
 <div class="dd-menu" id="dd-story">
 <a href="../about/"><b>Our story &amp; values</b><span>The story and principles behind Ronald Cigar</span></a>
-<a href="../craft/"><b>Craftsmanship</b><span>Four stages from leaf to luxury</span></a>
+<a href="../craftsmanship/"><b>Craftsmanship</b><span>Five stages from leaf to luxury</span></a>
 </div>
 </div>
 <a href="../journal/">Journal</a>
@@ -152,10 +152,10 @@ p{margin:0}.lead{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:60
 <button aria-label="Close menu" class="ic close" id="close-menu" type="button"><svg viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
 <a href="../home/#collection">Collection</a>
 <a href="../lounges/">Lounges</a>
-<a href="../partner/#venues">Find Us</a>
-<a class="sub" href="../partner/#join">Become a partner</a>
+<a href="../partner-venues/">Find Us</a>
+<a class="sub" href="../become-a-partner/">Become a partner</a>
 <a href="../about/">About Us</a>
-<a class="sub" href="../craft/">Craftsmanship</a>
+<a class="sub" href="../craftsmanship/">Craftsmanship</a>
 <a href="../journal/">Journal</a>
 <a class="btn btn-p" href="../home/#contact">Contact us</a>
 </div>
@@ -314,7 +314,7 @@ html[lang=zh] .hub-hd h1{font-family:var(--display);font-weight:500;font-size:cl
 <p>Premium cigars handcrafted in Indonesia by PT Cipta Gading Tembakao.</p>
 </div>
 <div><h4>Explore</h4><ul>
-<li><a href="../home/#collection">Collection</a></li><li><a href="../partner/#venues">Partner venues</a></li><li><a href="../partner/#join">Become a partner</a></li><li><a href="../about/">Our story &amp; values</a></li><li><a href="../craft/">Craftsmanship</a></li><li><a href="../journal/">Journal</a></li></ul></div>
+<li><a href="../home/#collection">Collection</a></li><li><a href="../partner-venues/">Partner venues</a></li><li><a href="../become-a-partner/">Become a partner</a></li><li><a href="../about/">Our story &amp; values</a></li><li><a href="../craftsmanship/">Craftsmanship</a></li><li><a href="../journal/">Journal</a></li></ul></div>
 <div><h4>Our lounges</h4>
 <address class="addr"><b>R Lounge Gading Serpong</b>Ruko Bolsena, Jl. Boulevard Raya Gading Serpong No.31 Blok D, Kelapa Dua, Kab. Tangerang, Banten 15810</address>
 <address class="addr"><b>R Lounge Bali</b>Jl. Kediri No.10, Tuban, Kuta, Kab. Badung, Bali 80361</address>
@@ -456,9 +456,27 @@ document.querySelectorAll('.dd').forEach(dd=>{
 
 /* ---------- this page ---------- */
 document.querySelectorAll('.nav a[href$="lounges/"],.drawer a[href$="lounges/"]').forEach(a=>a.setAttribute('aria-current','page'));
-const POS_SEL='main section,main article,main .grp-hd,footer';
-document.querySelectorAll('.lang a[hreflang]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('rc-lang',a.getAttribute('lang'));const els=[...document.querySelectorAll(POS_SEL)],y=scrollY+100;let k=-1;els.forEach((e,j)=>{if(e.getBoundingClientRect().top+scrollY<=y)k=j});const o=k<0?scrollY:scrollY-(els[k].getBoundingClientRect().top+scrollY);sessionStorage.setItem('rc-pos',JSON.stringify({p:a.href.split('#')[0],i:k,o:o}))}catch(e){}}));
-(()=>{let s=null;try{s=JSON.parse(sessionStorage.getItem('rc-pos')||'null');sessionStorage.removeItem('rc-pos')}catch(e){}if(!s||s.p!==location.href.split('#')[0])return;const go=()=>{const e=s.i<0?null:document.querySelectorAll(POS_SEL)[s.i];window.scrollTo({top:e?e.getBoundingClientRect().top+scrollY+s.o:s.o,behavior:'instant'})};go();addEventListener('load',go,{once:true});})();
+/* ---------- keep place on language switch ---------- */
+const POS_SEL='main section,main article,main .grp-hd,main details,footer';
+try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
+document.querySelectorAll('.lang a[hreflang]').forEach(a=>a.addEventListener('click',()=>{try{
+  localStorage.setItem('rc-lang',a.getAttribute('lang'));
+  const els=[...document.querySelectorAll(POS_SEL)],y=scrollY+100;let k=-1;
+  els.forEach((e,j)=>{if(e.getBoundingClientRect().top+scrollY<=y)k=j});
+  const o=k<0?scrollY:scrollY-(els[k].getBoundingClientRect().top+scrollY);
+  sessionStorage.setItem('rc-pos',JSON.stringify({p:new URL(a.href,location.href).pathname,i:k,o:o,t:Date.now()}));
+}catch(e){}}));
+(()=>{let s=null;try{s=JSON.parse(sessionStorage.getItem('rc-pos')||'null');sessionStorage.removeItem('rc-pos')}catch(e){}
+  if(!s||s.p!==location.pathname||Date.now()-s.t>15000)return;
+  const de=document.documentElement;let stop=false;
+  ['wheel','touchstart','keydown','mousedown'].forEach(ev=>addEventListener(ev,()=>{stop=true},{once:true,passive:true}));
+  const go=()=>{if(stop)return;const e=s.i<0?null:document.querySelectorAll(POS_SEL)[s.i];
+    const top=Math.max(0,Math.round(e?e.getBoundingClientRect().top+scrollY+s.o:s.o));
+    const prev=de.style.scrollBehavior;de.style.scrollBehavior='auto';window.scrollTo(0,top);de.style.scrollBehavior=prev};
+  go();requestAnimationFrame(go);setTimeout(go,120);setTimeout(go,400);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);
+  addEventListener('load',()=>{go();setTimeout(go,250)},{once:true});
+})();
 }
 </script>
 </body>
