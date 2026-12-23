@@ -50,7 +50,8 @@ p{margin:0}.lead{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:60
 #gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;background:rgba(6,5,4,.92);backdrop-filter:blur(8px)}
 #gate[hidden]{display:none}
 .gate-box{max-width:460px;width:100%;text-align:center;padding:48px 32px;background:var(--bg2);border:1px solid var(--line)}
-.gate-box .mark{font:600 20px/1 var(--brand);letter-spacing:.2em;color:var(--ink);margin-bottom:28px}
+.gate-box .mark{display:block;width:112px;height:112px;object-fit:contain;margin:0 auto 24px}
+.ft-logo img{width:96px;height:96px}
 .gate-box h2{font-size:clamp(30px,5vw,38px);margin-bottom:14px}
 .gate-box p{color:var(--ink2);font-size:16px;margin-bottom:32px}
 .gate-act{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.gate-act .btn{flex:1 1 150px}
@@ -58,7 +59,7 @@ p{margin:0}.lead{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:60
 </style>
 <div aria-labelledby="gate-t" aria-modal="true" hidden="" id="gate" role="dialog">
 <div class="gate-box">
-<div class="mark">RONALD CIGAR</div>
+<img alt="Ronald Cigar" class="mark" height="112" src="https://ronaldcigar.com/wp-content/uploads/2026/04/cropped-Logo_Ronald_Square-removebg-preview.png" width="112"/>
 <h2 id="gate-t">您是否已年满 21 岁？</h2>
 <p>本网站内容涉及烟草产品，仅供 21 岁及以上成年人浏览。</p>
 <div class="gate-act">
@@ -493,7 +494,7 @@ html[lang=zh] .lhero h1{font-family:var(--display);font-weight:500;font-size:cla
 <div class="wrap">
 <div class="ft-grid">
 <div>
-<a class="logo" href="../home/#top"><img alt="Ronald Cigar logo" height="44" loading="lazy" onerror="this.remove()" src="https://ronaldcigar.com/wp-content/uploads/2026/04/cropped-Logo_Ronald_Square-removebg-preview.png" width="44"/><span>RONALD CIGAR</span></a>
+<a aria-label="Ronald Cigar" class="logo ft-logo" href="../home/#top"><img alt="Ronald Cigar" height="96" loading="lazy" src="https://ronaldcigar.com/wp-content/uploads/2026/04/cropped-Logo_Ronald_Square-removebg-preview.png" width="96"/></a>
 <p>印度尼西亚手工高级雪茄，由 PT Cipta Gading Tembakao 出品。</p>
 </div>
 <div><h4>浏览</h4><ul>
